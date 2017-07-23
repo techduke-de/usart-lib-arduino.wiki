@@ -2,7 +2,7 @@
 #How to use
 An dieser Stelle soll eine kleine Einweisung in die Benutzung des Scripts erfolgen.
 
-## Serielle Schnittstelle initialisieren
+##Serielle Schnittstelle initialisieren
 `void USART_init(void)`
 
 ##Serielle Daten empfangen
